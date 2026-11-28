@@ -34,10 +34,13 @@
 \renewcommand{\ULdepth}{3.8pt}
 \contourlength{0.8pt}
 
-\newcommand{\myuline}[1]{%
-  \uline{\phantom{#1}}%
-  \llap{\contour{white}{#1}}%
-}
+% The contour version below draws each word several times, so ATS parsers
+% and pdftotext read it repeated ("niks-skersts niks-skersts ...").
+% \newcommand{\myuline}[1]{%
+%   \uline{\phantom{#1}}%
+%   \llap{\contour{white}{#1}}%
+% }
+\newcommand{\myuline}[1]{\uline{#1}}
 
 %----------------------------------------
 
@@ -125,15 +128,20 @@
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
+
 \begin{document}
 %----------HEADING----------
 
 {\Huge Niks Skersts}
 \\
 $|$
+\faMapMarker*
+\thinspace \thinspace
+Riga, Latvia $|$
+% \faPhone \thinspace \thinspace +371 XXXXXXXX $|$
 \BlueHref{https://www.linkedin.com/in/niks-skersts/}{
     \faLinkedin
-    \thinspace \thinspace        
+    \thinspace \thinspace
     \myuline{niks-skersts}} $|$
 \BlueHref{https://github.com/NiksSkersts}{
     \faGithub
@@ -144,20 +152,9 @@ $|$
     \thinspace \thinspace
     \myuline{cv@nikssk.id.lv}} $|$
 
-%-----------EDUCATION-----------
-% Samainīt vietām vietu un datumu, lai būtu vienots formāts visā CV
-\section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Latvia University of Life Sciences and Technologies}{2019 -- 2023}
-      {Bachelor of Engineering in Computer Control and Computer Science}{Jelgava, Latvia}
-    \resumeItemListStart
-     \resumeItem{
-     Bachelor Thesis: "IPv6 ieviešana Latvijas Biozinātņu un tehnoloģiju universitātē".\\ 
-     ENG: Deployment of IPv6 protocol at Latvia University of Life Sciences and Technologies.
-     }
-    \resumeItemListEnd
-  \resumeSubHeadingListEnd
+%-----------SUMMARY-----------
+\section{Summary}
+\large{IT generalist with 5 years of experience running Linux and Windows infrastructure for a ship management company and a university. I automate server and container upkeep with Ansible and Docker, monitor with Zabbix, own disaster recovery, and support users both on shore and on vessels at sea.}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
@@ -180,34 +177,51 @@ $|$
         \resumeItem{End-user support in Windows environment.}
       \resumeItemListEnd
     \resumeSubHeadingListEnd
-      
+
+%-----------EDUCATION-----------
+% Samainīt vietām vietu un datumu, lai būtu vienots formāts visā CV
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Latvia University of Life Sciences and Technologies}{2019 -- 2023}
+      {Bachelor of Engineering in Computer Control and Computer Science}{Jelgava, Latvia}
+    \resumeItemListStart
+     \resumeItem{
+     Bachelor Thesis: Deployment of IPv6 protocol at Latvia University of Life Sciences and Technologies.\\
+     (LV: ``IPv6 ieviešana Latvijas Biozinātņu un tehnoloģiju universitātē''.)
+     }
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
 \section{Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \large{\item{
-     \textbf{Languages}{: Latvian - native, English - B2.}\\
-     \textbf{Basic knowledge at}{:}
-     \resumeItemListStart
-        \resumeItem{Scripting and automation with Bash, PowerShell, and Python; working knowledge of C\#, PL/SQL, and HTML/CSS.}
-        \resumeItem{Tools: PuTTY, Tabby, Wireshark, Nmap, Clonezilla, and iPerf.}
-     \resumeItemListEnd
-     \textbf{Good knowledge at}{:}
-     \resumeItemListStart
-        \resumeItem{Administering and troubleshooting Windows OS and GNU/Linux OS (mainly Debian and Debian based systems like Proxmox).}
-        \resumeItem{Ansible for automating system upkeep and configuration. Recently moved from CLI to using \BlueHref{https://semaphoreui.com/}{\myuline{SemaphoreUI}} as frontend. }
-        \resumeItem{Docker container deployment and upkeep, largely automated with Ansible.}
-        \resumeItem{Deployment and upkeep of physical infrastructure - servers and networking. }
-        \resumeItem{Device, user, and app management in Microsoft Intune.}
-     \resumeItemListEnd
+     \textbf{Operating systems}{: Debian and Debian-based GNU/Linux, Proxmox VE, Windows (workstations and server environment)}\\
+     \textbf{Automation}{: Ansible with \BlueHref{https://semaphoreui.com/}{\myuline{SemaphoreUI}}, Bash, PowerShell, Python}\\
+     \textbf{Containers}{: Docker, deployment and upkeep largely automated with Ansible}\\
+     \textbf{Monitoring}{: Zabbix}\\
+     \textbf{Backup \& DR}{: disaster recovery setup and monitoring, ZFS, Clonezilla}\\
+     \textbf{Networking}{: IPv4/IPv6, OSI L1/L2, servers and network hardware, Wireshark, Nmap, iPerf}\\
+     \textbf{Endpoint management}{: Microsoft Intune (device, user, and app management)}\\
+     \textbf{Other}{: working knowledge of C\#, PL/SQL, HTML/CSS; PuTTY, Tabby}\\
+     \textbf{Languages}{: Latvian -- native, English -- C1 (fluent; daily professional use, lived in an English-speaking country)}
      }}
  \end{itemize}
- 
-\section{Interests \& Goals}
-\large{Major Thanks goes to the folk from whom I am able to learn and keep myself updated:}
-\resumeItemListStart
-\resumeItem{\textbf{Podcasts:} \BlueHref{https://latenightlinux.com/}{Late Night Linux Family}, \BlueHref{https://blog.apnic.net/ping-podcast/}{PING by APNIC}, \BlueHref{https://labs.ripe.net/category/podcasts/}{The RIPE Labs Podcast by RIPE}, \BlueHref{https://enterpriselinuxsecurity.show/}{Enterprise Linux Security}, \BlueHref{https://packetpushers.net/}{Packet Pushers}}
-\resumeItem{\textbf{General:} \BlueHref{https://www.jeffgeerling.com/}{Jeff Geerling} for Ansible, \BlueHref{https://klarasystems.com/}{Klara Systems} mainly for dealing with ZFS and server administration. }
-\resumeItem{\textbf{Fun:} \BlueHref{https://tuxdigital.com/}{TuxDigital Network}, \BlueHref{https://www.jupiterbroadcasting.com/}{Jupiter Broadcasting}, \BlueHref{https://twit.tv/}{TWiT}}
-\resumeItemListEnd
+
+%-----------KEEPING CURRENT-----------
+\section{Keeping Current}
+\large{\BlueHref{https://packetpushers.net/}{Packet Pushers}, \BlueHref{https://blog.apnic.net/ping-podcast/}{PING by APNIC}, \BlueHref{https://labs.ripe.net/category/podcasts/}{RIPE Labs}, \BlueHref{https://enterpriselinuxsecurity.show/}{Enterprise Linux Security}, \BlueHref{https://latenightlinux.com/}{Late Night Linux}, \BlueHref{https://www.jeffgeerling.com/}{Jeff Geerling} (Ansible), \BlueHref{https://klarasystems.com/}{Klara Systems} (ZFS).}
+
+%-----------PROJECTS (fill in)-----------
+% \section{Projects}
+% \resumeSubHeadingListStart
+%   \resumeProjectHeading{\textbf{Homelab} $|$ \emph{Proxmox, ZFS, Ansible}}{2023 -- Present}
+%   \resumeItemListStart
+%     \resumeItem{What you run, what you learned, link to repo.}
+%   \resumeItemListEnd
+% \resumeSubHeadingListEnd
+
 \begin{flushright}
     \small{(This CV is open source at \BlueHref{https://github.com/NiksSkersts/CV}{Github}).}
 \end{flushright}
