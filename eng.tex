@@ -85,6 +85,9 @@
 
 %-------------------------
 % Custom commands
+% Red placeholder for facts still to fill in. Before sending the CV, check
+% that none are left:  grep -n '\\TODO{' eng.tex
+\newcommand{\TODO}[1]{\textcolor{red}{[#1]}}
 \newcommand{\BlueHref}[3][blue]{\href{#2}{\color{#1}{#3}}}%
 
 \newcommand{\resumeItem}[1]{
@@ -154,7 +157,10 @@ Riga, Latvia $|$
 
 %-----------SUMMARY-----------
 \section{Summary}
-\large{IT generalist with 5 years of experience running Linux and Windows infrastructure for a ship management company and a university. I automate server and container upkeep with Ansible and Docker, monitor with Zabbix, own disaster recovery, and support users both on shore and on vessels at sea.}
+\large{IT generalist with 5 years of experience running Linux and Windows infrastructure for a ship management company and a university. I automate server and container upkeep with Ansible and Docker, monitor with Zabbix, own disaster recovery, and support users both on shore and on vessels at sea.
+% Point 5: name the role you are applying for, tailored per application, e.g.:
+% Looking for a Systems Administrator / Infrastructure Engineer role.
+}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
@@ -163,18 +169,22 @@ Riga, Latvia $|$
       {IT Manager}{June 2024 -- Present }
       {SIA TBMarine Shipmanagement (Riga)}{Riga, Latvia}
       \resumeItemListStart
-        \resumeItem{Maintenance of Ansible, Zabbix, Docker, and various Docker containers.}
-        \resumeItem{Responsible for disaster recovery system setup, maintenance, and monitoring.}
-        \resumeItem{Upkeep of Linux servers and the Windows environment.}
-        \resumeItem{Windows and Linux support for end-users at shore and at sea.}
+        \resumeItem{Automate configuration and upkeep of \TODO{N} Linux and Windows hosts with Ansible and SemaphoreUI, cutting routine maintenance from \TODO{X} to \TODO{Y} hours per week.}
+        \resumeItem{Set up and maintain the disaster recovery and backup system; restores tested \TODO{how often}, recovery time of \TODO{X} hours.}
+        \resumeItem{Run \TODO{N} Docker-based services (\TODO{e.g. which ones}), deployed and updated through Ansible, and monitor \TODO{N} hosts and devices with Zabbix.}
+        \resumeItem{Support \TODO{N} users in the shore office and on \TODO{N} vessels at sea, over \TODO{Starlink / VSAT} links; manage their devices and apps in Microsoft Intune.}
+        % Point 5 (2026/27): maritime cyber resilience is in high demand. Uncomment ONLY if true and edit to match what you did:
+        % \resumeItem{Contributed to vessel cyber resilience (IACS UR E26/E27, IMO cyber risk management): network segmentation, onboard backups, and audit preparation.}
+        % \resumeItem{Supported NIS2 / Latvian National Cybersecurity Law compliance: asset inventory, incident response procedures, and backup policies.}
       \resumeItemListEnd
 
       \resumeSubheading
       {Service Engineer}{October 2021 -- June 2024  }
       {Latvia University of Life Sciences and Technologies}{Jelgava, Latvia}
       \resumeItemListStart
-        \resumeItem{Duties include upkeep of Windows workstations, GNU/Linux servers, software, and its licensing, printers, copiers, and work with OSI L1, L2 networking.}
-        \resumeItem{End-user support in Windows environment.}
+        \resumeItem{Maintained \TODO{N} Windows workstations and \TODO{N} GNU/Linux servers, plus software licensing, printers, and copiers.}
+        \resumeItem{Maintained campus network cabling and switching (OSI L1/L2) across \TODO{N} buildings.}
+        \resumeItem{Provided Windows end-user support to \TODO{N} staff and students.}
       \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -190,6 +200,7 @@ Riga, Latvia $|$
      Bachelor Thesis: Deployment of IPv6 protocol at Latvia University of Life Sciences and Technologies.\\
      (LV: ``IPv6 ieviešana Latvijas Biozinātņu un tehnoloģiju universitātē''.)
      }
+     \resumeItem{Outcome: \TODO{was IPv6 deployed? scope, e.g. dual-stack on N subnets / campus-wide}.}
     \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -205,9 +216,24 @@ Riga, Latvia $|$
      \textbf{Networking}{: IPv4/IPv6, OSI L1/L2, servers and network hardware, Wireshark, Nmap, iPerf}\\
      \textbf{Endpoint management}{: Microsoft Intune (device, user, and app management)}\\
      \textbf{Other}{: working knowledge of C\#, PL/SQL, HTML/CSS; PuTTY, Tabby}\\
+     % Point 5 (2026/27 keywords): uncomment a row once you have hands-on use, even in a homelab.
+     % \textbf{Infrastructure as Code}{: Terraform / OpenTofu, Git-based workflows}\\
+     % \textbf{Observability}{: Prometheus, Grafana}\\
+     % \textbf{Orchestration}{: Kubernetes (k3s)}\\
+     % \textbf{Identity}{: Microsoft Entra ID, Microsoft 365}\\
+     % \textbf{Security \& compliance}{: IACS UR E26/E27, NIS2, network segmentation}\\
+     % \textbf{AI-assisted ops}{: LLM tools for scripting and documentation}\\
      \textbf{Languages}{: Latvian -- native, English -- C1 (fluent; daily professional use, lived in an English-speaking country)}
      }}
  \end{itemize}
+
+%-----------CERTIFICATIONS (point 5, fill in)-----------
+% Even one "in progress" helps with ATS filters. Good fits: RHCSA or LFCS (Linux),
+% CCNA (networking), MD-102 (Intune/endpoint), SC-300 (Entra ID identity).
+% \section{Certifications}
+% \resumeSubHeadingListStart
+%   \resumeProjectHeading{\textbf{RHCSA -- Red Hat Certified System Administrator}}{in progress, 2027}
+% \resumeSubHeadingListEnd
 
 %-----------KEEPING CURRENT-----------
 \section{Keeping Current}
