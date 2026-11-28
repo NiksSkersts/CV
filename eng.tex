@@ -25,27 +25,15 @@
 \usepackage{graphicx}
 \usepackage{amsmath}
 
-%--------------UNDERLINING---------------
-% taken from https://alexwlchan.net/2017/10/latex-underlines/
-
 \usepackage{contour}
 \usepackage{ulem}
 
 \renewcommand{\ULdepth}{3.8pt}
 \contourlength{0.8pt}
 
-\newcommand{\myuline}[1]{%
-  \uline{\phantom{#1}}%
-  \llap{\contour{white}{#1}}%
-}
+\newcommand{\myuline}[1]{\uline{#1}}
 
-%----------------------------------------
-
-%\graphicspath{ {./Images/} }
-
-%----------FONT OPTIONS----------
 \usepackage{fontspec}
-\usepackage{fontawesome5}
 \setmainfont[ExternalLocation=Fonts/]{Junicode.ttf}%
   [Ligatures=TeX,
   BoldFont=Junicode-Bold.ttf,
@@ -53,35 +41,21 @@
   BoldItalicFont=Junicode-BoldItalic.ttf]
 
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}%
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\iffalse
-% \iftrue
-\addtolength{\oddsidemargin}{0.3in}
-\addtolength{\marginparsep}{0.3in}
-\addtolength{\evensidemargin}{0.3in}
-\addtolength{\textwidth}{-0.5in}
-\addtolength{\topmargin}{0.3in}
-\addtolength{\textheight}{0.3in}
-\fi
 
 \urlstyle{same}
 
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Sections formatting
 \titleformat{\section}{
     {\color{gray}\titlerule} \vspace{-5pt}
     \vspace{8pt}\scshape\raggedright\large
 }{}{0pt}{}
 
-%-------------------------
-% Custom commands
 \newcommand{\BlueHref}[3][blue]{\href{#2}{\color{#1}{#3}}}%
 
 \newcommand{\resumeItem}[1]{
@@ -108,7 +82,7 @@
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \large#1 & #2 \\
+      \large#1 & \normalsize #2 \\
     \end{tabular*}\vspace{-7pt}
 }
 
@@ -121,98 +95,89 @@
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-
 \begin{document}
-%----------HEADING----------
 
 {\Huge Niks Skersts}
 \\
-$|$
-\BlueHref{https://www.linkedin.com/in/niks-skersts/}{
-    \faLinkedin
-    \thinspace \thinspace        
-    \myuline{niks-skersts}} $|$
-\BlueHref{https://github.com/NiksSkersts}{
-    \faGithub
-    \thinspace \thinspace
-    \myuline{NiksSkersts}} $|$
-\BlueHref{mailto:cv@nikssk.id.lv}{
-    \faEnvelope
-    \thinspace \thinspace
-    \myuline{cv@nikssk.id.lv}} $|$
+Riga, Latvia $|$
+\BlueHref{mailto:cv@nikssk.id.lv}{\myuline{cv@nikssk.id.lv}} $|$
+\BlueHref{https://www.linkedin.com/in/niks-skersts/}{\myuline{LinkedIn}} $|$
+\BlueHref{https://github.com/NiksSkersts}{\myuline{GitHub}} $|$
+\BlueHref{https://nikssk.id.lv/}{\myuline{nikssk.id.lv}} $|$
+\BlueHref{https://www.facebook.com/niks.skersts}{\myuline{Facebook}}
 
-%-----------EDUCATION-----------
-% Samainīt vietām vietu un datumu, lai būtu vienots formāts visā CV
-\section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Latvia University of Life Sciences and Technologies}{2019 -- 2023}
-      {Bachelor Degree of Engineering in Computer Control and Computer Science}{Jelgava, Latvia}
-    \resumeItemListStart
-     \resumeItem{
-     Bachelor Thesis: "IPv6 ieviešana Latvijas Biozinātņu un tehnoloģiju universitātē".\\ 
-     ENG: Deployment of IPv6 protocol at Latvia University of Life Sciences and Technologies.
-     }
-    \resumeItemListEnd
-  \resumeSubHeadingListEnd
+\section{Summary}
+\large{IT generalist with five years of experience in Linux and Windows administration, networking, and user support.
+I keep shipboard systems running by managing Proxmox hosts and Linux VMs over satellite links and automating server configuration with Ansible.
+}
 
-%-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
       \resumeSubheading
-      {IT Manager}{June 2024 -- Present }
+      {IT Manager}{June 2024 -- Present}
       {SIA TBMarine Shipmanagement (Riga)}{Riga, Latvia}
       \resumeItemListStart
-        \resumeItem{Maintenance of Ansible, Zabbix, Docker, and and various Docker software containers.}
-        \resumeItem{Responsible for disaster recovery system setup, maintenance, and monitoring.}
-        \resumeItem{Upkeep of Linux server and Windows environment.}
-        \resumeItem{Windows and Linux support for end-users at shore and at sea.}
+        \resumeItem{Handle day-to-day IT for about 14 vessels as part of a five-person team covering more than 50.}
+        \resumeItem{Deploy and update Proxmox hosts and Linux VMs across the fleet.}
+        \resumeItem{Use Ansible for configuration management and Zabbix to monitor servers and backups.}
+        \resumeItem{Maintain backup and recovery systems, including Bash scripts for Firebird databases.}
+        \resumeItem{Respond to after-hours outages and work with crews and providers to restore services and satellite links.}
+        \resumeItem{Administer Zammad and handle tickets for account access, software sync, and server issues.}
+        \resumeItem{Manage Intune and Microsoft 365 for the shore office.}
       \resumeItemListEnd
 
       \resumeSubheading
-      {Service Engineer}{October 2021 -- June 2024  }
+      {Service Engineer}{October 2021 -- June 2024}
       {Latvia University of Life Sciences and Technologies}{Jelgava, Latvia}
       \resumeItemListStart
-        \resumeItem{Duties include upkeep of Windows workstations, GNU/Linux servers, software, and its licensing, printers, copiers, and work with OSI L1, L2 networking.}
-        \resumeItem{End-user support in Windows environment.}
+        \resumeItem{Helped staff across two faculties troubleshoot Windows workstation issues.}
+        \resumeItem{Maintained Linux servers, printers, and copiers and managed software licenses.}
+        \resumeItem{Configured switches and VLANs and worked on network cabling.}
       \resumeItemListEnd
     \resumeSubHeadingListEnd
-      
+
 \section{Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \large{\item{
-     \textbf{Languages}{: Latvian - native, English - B2.}\\
-     \textbf{Basic knowledge at}{:}
-     \resumeItemListStart
-        \resumeItem{C\#, Python, PLSQL, HTML/CSS, BASH, and Powershell. I am not much of a programmer, but I can write a script to get the job done.}
-        \resumeItem{Various tools like Putty, Tabby.sh, Wireshark, NMAP, Clonezilla, and IPerf. List is always growing as time goes. Tools come and go.}
-     \resumeItemListEnd
-     \textbf{Good knowledge at}{:}
-     \resumeItemListStart
-        \resumeItem{Administering and troubleshooting Windows OS and GNU/Linux OS (mainly Debian and Debian based systems like Proxmox).}
-        \resumeItem{Ansible for automating system upkeep and configuration. Recently moved from CLI to using \BlueHref{https://semaphoreui.com/}{\myuline{SemaphoreUI}} as frontend. }
-        \resumeItem{Docker container deployment and upkeep. A lot of is now being done using Ansible.}
-        \resumeItem{Deployment and upkeep of physical infrastructure - servers and networking. }
-     \resumeItemListEnd
-     \textbf{Great knowledge at}{: This section is left intentionally blank. Working at SMBs comes with an disadvantage of being jack of all trades, master of none. \newline However, I can use Google, so that's great. }\\
-     \textbf{Lack of knowledge at}{: Windows AD (I am dealing with device, user, app management on Intunes, but lack knowledge on more advanced topics). }
+     \textbf{Operating systems}{: Linux (primarily Debian and Ubuntu), Windows Server, Windows workstations}\\
+     \textbf{Virtualization \& containers}{: Proxmox VE, Docker, LXC}\\
+     \textbf{Automation, scripting \& monitoring}{: Ansible, Bash, PowerShell, Python, Zabbix}\\
+     \textbf{Storage \& disk imaging}{: ZFS, Clonezilla}\\
+     \textbf{Networking \& web}{: IPv4/IPv6, VLANs, switching, cabling, VPNs, MikroTik, Caddy reverse proxy, TLS}\\
+     \textbf{Network tools}{: Wireshark, Nmap, iPerf, NetBox}\\
+     \textbf{Microsoft administration}{: Intune device and app management, Microsoft 365 user administration}\\
+     \textbf{Helpdesk administration}{: Zammad}\\
+     \textbf{Languages}{: Latvian -- native, English -- C1 Advanced (\BlueHref{https://cert.efset.org/49xJq9}{\myuline{EF SET}} 70/100, 2026)}
      }}
  \end{itemize}
- 
-\section{Interests \& Goals}
-\large{Major Thanks goes to the folk from whom I am able to learn and keep myself updated:}
-\resumeItemListStart
-\resumeItem{\textbf{Podcasts:} \BlueHref{https://latenightlinux.com/}{Late Night Linux Family}, \BlueHref{https://blog.apnic.net/ping-podcast/}{PING by APNIC}, \BlueHref{https://labs.ripe.net/category/podcasts/}{The RIPE Labs Podcast by RIPE}, \BlueHref{https://enterpriselinuxsecurity.show/}{Enterprise Linux Security}, \BlueHref{https://packetpushers.net/}{Packet Pushers}}
-\resumeItem{\textbf{General:} \BlueHref{https://www.jeffgeerling.com/}{Jeff Geerling} for Ansible, \BlueHref{https://klarasystems.com/}{Klara Systems} mainly for dealing with ZFS and server administration. }
-\resumeItem{\textbf{Fun:} \BlueHref{https://tuxdigital.com/}{TuxDigital Network}, \BlueHref{https://www.jupiterbroadcasting.com/}{Jupiter Broadcasting}, \BlueHref{https://twit.tv/}{TWiT}}
-\resumeItemListEnd
+
+\section{Education \& Training}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Latvia University of Life Sciences and Technologies}{2019 -- 2023}
+      {Bachelor of Engineering in Computer Control and Computer Science}{Jelgava, Latvia}
+    \resumeItemListStart
+     \resumeItem{
+     Bachelor's thesis: Deploying IPv6 at Latvia University of Life Sciences and Technologies\\
+     (LV: ``IPv6 ieviešana Latvijas Biozinātņu un tehnoloģiju universitātē'')
+     }    \resumeItemListEnd
+    \resumeProjectHeading{\textbf{Zammad Administrator Training} (2-day vendor course)}{July 2026}
+    \resumeProjectHeading{\textbf{CyberChess 2024 Seminar} (Latvia's National Cybersecurity Law)}{October 2024}
+  \resumeSubHeadingListEnd
+
+\section{Keeping Current}
+  \resumeSubHeadingListStart
+    \item
+      \resumeItemListStart
+        \resumeItem{Run a Proxmox homelab to try out self-hosted services and automation.}
+        \resumeItem{Use a MikroTik CCR router and switch, with VPN-only access to internal services.}
+        \resumeItem{Follow Linux, networking, and security blogs and podcasts (\BlueHref{https://github.com/NiksSkersts/CV/blob/main/subscriptions-latest.opml}{\myuline{RSS subscriptions}}).}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\vspace{4pt}
 \begin{flushright}
-    \small{(This CV is open source at \BlueHref{https://github.com/NiksSkersts/CV}{Github}).}
+    \small{(This CV is open source at \BlueHref{https://github.com/NiksSkersts/CV}{\myuline{GitHub}}).}
 \end{flushright}
 
-
-%-------------------------------------------
 \end{document}
