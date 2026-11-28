@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Subscriptions</title>
+  </head>
+  <body>
+    <outline title="Latvijas ziņas" text="Latvijas ziņas">
+      <outline title="Delfi" text="Delfi" type="rss" xmlUrl="https://www.delfi.lv/rss.php" htmlUrl="https://www.delfi.lv"/>
+      <outline title="Delfi – Bizness" text="Delfi – Bizness" type="rss" xmlUrl="https://www.delfi.lv/rss/?channel=bizness" htmlUrl="https://www.delfi.lv/bizness"/>
+      <outline title="Diena" text="Diena" type="rss" xmlUrl="https://diena.lv/rss" htmlUrl="https://diena.lv"/>
+      <outline title="Dienas Bizness" text="Dienas Bizness" type="rss" xmlUrl="https://db.lv/rss/" htmlUrl="https://db.lv"/>
+      <outline title="Ir" text="Ir" type="rss" xmlUrl="https://ir.lv/rss" htmlUrl="https://ir.lv"/>
+      <outline title="Jauns.lv" text="Jauns.lv" type="rss" xmlUrl="https://jauns.lv/rss" htmlUrl="https://jauns.lv"/>
+      <outline title="LSM – Rīga" text="LSM – Rīga" type="rss" xmlUrl="https://www.lsm.lv/rss/?lang=lv&amp;catid=22695" htmlUrl="https://www.lsm.lv/"/>
+      <outline title="LSM – Tehnoloģijas un zinātne" text="LSM – Tehnoloģijas un zinātne" type="rss" xmlUrl="https://www.lsm.lv/rss/?lang=lv&amp;catid=61" htmlUrl="https://www.lsm.lv/"/>
+      <outline title="LSM – Ziņas" text="LSM – Ziņas" type="rss" xmlUrl="https://www.lsm.lv/rss/?lang=lv&amp;catid=14" htmlUrl="https://www.lsm.lv/"/>
+      <outline title="Latvijas Avīze" text="Latvijas Avīze" type="rss" xmlUrl="https://www.la.lv/feed" htmlUrl="https://www.la.lv"/>
+      <outline title="NRA" text="NRA" type="rss" xmlUrl="https://nra.lv/rss/jaunakas-zinas/" htmlUrl="https://nra.lv/jaunakas-zinas/"/>
+      <outline title="Re:Baltica" text="Re:Baltica" type="rss" xmlUrl="https://rebaltica.lv/feed/" htmlUrl="https://rebaltica.lv"/>
+      <outline title="TV3 Ziņas" text="TV3 Ziņas" type="rss" xmlUrl="https://zinas.tv3.lv/feed/" htmlUrl="https://tv3.lv"/>
+      <outline title="TVNET" text="TVNET" type="rss" xmlUrl="https://www.tvnet.lv/rss" htmlUrl="https://www.tvnet.lv"/>
+      <outline title="Talsu Vēstis" text="Talsu Vēstis" type="rss" xmlUrl="https://retalsi.lv/feed" htmlUrl="https://retalsi.lv/"/>
+    </outline>
+    <outline title="Linux / Infrastructure" text="Linux / Infrastructure">
+      <outline title="Brendan Gregg" text="Brendan Gregg" type="rss" xmlUrl="https://www.brendangregg.com/blog/rss.xml" htmlUrl="http://www.brendangregg.com/blog"/>
+      <outline title="Charity Majors" text="Charity Majors" type="rss" xmlUrl="https://charity.wtf/feed" htmlUrl="https://charity.wtf"/>
+      <outline title="Dan Luu" text="Dan Luu" type="rss" xmlUrl="https://danluu.com/atom.xml" htmlUrl="https://danluu.com/atom/index.xml"/>
+      <outline title="Julia Evans" text="Julia Evans" type="rss" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="https://jvns.ca/atom.xml"/>
+      <outline title="LWN.net" text="LWN.net" type="rss" xmlUrl="https://lwn.net/headlines/rss" htmlUrl="https://lwn.net"/>
+      <outline title="Surfing Complexity" text="Surfing Complexity" type="rss" xmlUrl="https://surfingcomplexity.blog/feed/" htmlUrl="https://surfingcomplexity.blog"/>
+    </outline>
+    <outline title="Networking" text="Networking">
+      <outline title="APNIC Blog" text="APNIC Blog" type="rss" xmlUrl="https://blog.apnic.net/feed//" htmlUrl="https://blog.apnic.net"/>
+      <outline title="Andree’s Musings" text="Andree’s Musings" type="rss" xmlUrl="https://toonk.io/rss/" htmlUrl="http://toonk.io/"/>
+      <outline title="Cloudflare Blog" text="Cloudflare Blog" type="rss" xmlUrl="https://blog.cloudflare.com/rss/" htmlUrl="https://blog.cloudflare.com/"/>
+      <outline title="NLnet Labs" text="NLnet Labs" type="rss" xmlUrl="https://blog.nlnetlabs.nl/rss/" htmlUrl="https://blog.nlnetlabs.nl/"/>
+      <outline title="Packet Pushers" text="Packet Pushers" type="rss" xmlUrl="https://feeds.packetpushers.net/packetpushersfullfeed/" htmlUrl="https://packetpushers.net/"/>
+      <outline title="RIPE Labs" text="RIPE Labs" type="rss" xmlUrl="https://labs.ripe.net/feed.xml" htmlUrl="https://labs.ripe.net"/>
+      <outline title="RouterJockey" text="RouterJockey" type="rss" xmlUrl="https://routerjockey.com/index.xml" htmlUrl="https://routerjockey.com/"/>
+      <outline title="The Hedge" text="The Hedge" type="rss" xmlUrl="https://rule11.tech/category/hedge/feed/" htmlUrl="https://rule11.tech/category/hedge/"/>
+      <outline title="Weberblog" text="Weberblog" type="rss" xmlUrl="https://weberblog.net/feed/" htmlUrl="https://weberblog.net"/>
+      <outline title="ipSpace.net" text="ipSpace.net" type="rss" xmlUrl="https://blog.ipspace.net/atom.xml" htmlUrl="https://blog.ipspace.net/index.xml"/>
+    </outline>
+    <outline title="Nextcloud" text="Nextcloud">
+      <outline title="Blog" text="Blog" type="rss" xmlUrl="https://nextcloud.com/blog/feed/" htmlUrl="https://nextcloud.com/blog/"/>
+      <outline title="Newest app releases" text="Newest app releases" type="rss" xmlUrl="https://apps.nextcloud.com/en/feeds/releases.rss" htmlUrl="http://apps.nextcloud.com/"/>
+      <outline title="Nextcloud.AIO" text="Nextcloud.AIO" type="rss" xmlUrl="https://github.com/nextcloud/all-in-one/releases.atom?utm_source=chatgpt.com" htmlUrl="https://github.com/nextcloud/all-in-one/releases"/>
+      <outline title="Nextcloud.News" text="Nextcloud.News" type="rss" xmlUrl="https://github.com/nextcloud/news/releases.atom?utm_source=chatgpt.com" htmlUrl="https://github.com/nextcloud/news/releases"/>
+      <outline title="Nextcloud.Server" text="Nextcloud.Server" type="rss" xmlUrl="https://github.com/nextcloud/server/releases.atom" htmlUrl="https://github.com/nextcloud/server/releases"/>
+      <outline title="Release Archives - Nextcloud" text="Release Archives - Nextcloud" type="rss" xmlUrl="https://nextcloud.com/blog/category/release/feed/" htmlUrl="https://nextcloud.com/blog/category/release/"/>
+    </outline>
+    <outline title="Podcasts" text="Podcasts">
+      <outline title="Destination Linux" text="Destination Linux" type="rss" xmlUrl="https://feeds.fireside.fm/destinationlinux/rss" htmlUrl="https://destinationlinux.net"/>
+      <outline title="N Is For Networking" text="N Is For Networking" type="rss" xmlUrl="https://feeds.packetpushers.net/nisfornetworking" htmlUrl="https://packetpushers.net/"/>
+      <outline title="PING" text="PING" type="rss" xmlUrl="https://feeds.blubrry.com/feeds/ping_podcast.xml" htmlUrl="https://blog.apnic.net"/>
+      <outline title="Untitled Linux Show (Audio)" text="Untitled Linux Show (Audio)" type="rss" xmlUrl="https://feeds.twit.tv/uls.xml" htmlUrl="https://twit.tv/shows/untitled-linux-show"/>
+    </outline>
+    <outline title="Releases" text="Releases">
+      <outline title="Audiobookshelf" text="Audiobookshelf" type="rss" xmlUrl="https://github.com/advplyr/audiobookshelf/releases.atom" htmlUrl="https://github.com/advplyr/audiobookshelf/releases"/>
+      <outline title="Bitwarden" text="Bitwarden" type="rss" xmlUrl="https://github.com/bitwarden/clients/releases.atom" htmlUrl="https://github.com/bitwarden/clients/releases"/>
+      <outline title="Bookorbit" text="Bookorbit" type="rss" xmlUrl="https://github.com/bookorbit/bookorbit/releases.atom" htmlUrl="https://github.com/bookorbit/bookorbit/releases"/>
+      <outline title="Caddy" text="Caddy" type="rss" xmlUrl="https://github.com/caddyserver/caddy/releases.atom" htmlUrl="https://github.com/caddyserver/caddy/releases"/>
+      <outline title="Copyparty" text="Copyparty" type="rss" xmlUrl="https://github.com/9001/copyparty/releases.atom" htmlUrl="https://github.com/9001/copyparty/releases"/>
+      <outline title="Joplin" text="Joplin" type="rss" xmlUrl="https://github.com/laurent22/joplin/releases.atom" htmlUrl="https://github.com/laurent22/joplin/releases"/>
+      <outline title="NetBox" text="NetBox" type="rss" xmlUrl="https://github.com/netbox-community/netbox/releases.atom" htmlUrl="https://github.com/netbox-community/netbox/releases"/>
+      <outline title="Proxmox — Press Releases" text="Proxmox — Press Releases" type="rss" xmlUrl="https://www.proxmox.com/en/about/company-details/press-releases?format=feed&amp;type=rss" htmlUrl="https://www.proxmox.com/en/about/company-details/press-releases"/>
+      <outline title="Stirling PDF" text="Stirling PDF" type="rss" xmlUrl="https://github.com/Stirling-Tools/Stirling-PDF/releases.atom" htmlUrl="https://github.com/Stirling-Tools/Stirling-PDF/releases"/>
+      <outline title="it-tools" text="it-tools" type="rss" xmlUrl="https://github.com/CorentinTh/it-tools/releases.atom" htmlUrl="https://github.com/CorentinTh/it-tools/releases"/>
+    </outline>
+    <outline title="Security" text="Security">
+      <outline title="Internet Society" text="Internet Society" type="rss" xmlUrl="https://www.internetsociety.org/blog/feed/" htmlUrl="https://www.internetsociety.org/blog/"/>
+      <outline title="Project Zero" text="Project Zero" type="rss" xmlUrl="https://projectzero.google/feed.xml" htmlUrl="https://projectzero.google/"/>
+      <outline title="SANS Internet Storm Center" text="SANS Internet Storm Center" type="rss" xmlUrl="https://isc.sans.edu/rssfeed.xml" htmlUrl="https://isc.sans.edu"/>
+      <outline title="Schneier on Security" text="Schneier on Security" type="rss" xmlUrl="https://www.schneier.com/feed/atom/" htmlUrl="https://www.schneier.com/"/>
+      <outline title="Trail of Bits" text="Trail of Bits" type="rss" xmlUrl="https://blog.trailofbits.com/index.xml" htmlUrl="https://blog.trailofbits.com/"/>
+    </outline>
+  </body>
+</opml>
