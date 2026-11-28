@@ -48,7 +48,6 @@
 
 %----------FONT OPTIONS----------
 \usepackage{fontspec}
-\usepackage{fontawesome5}
 \setmainfont[ExternalLocation=Fonts/]{Junicode.ttf}%
   [Ligatures=TeX,
   BoldFont=Junicode-Bold.ttf,
@@ -137,27 +136,16 @@
 
 {\Huge Niks Skersts}
 \\
-$|$
-\faMapMarker*
-\thinspace \thinspace
 Riga, Latvia $|$
-% \faPhone \thinspace \thinspace +371 XXXXXXXX $|$
-\BlueHref{https://www.linkedin.com/in/niks-skersts/}{
-    \faLinkedin
-    \thinspace \thinspace
-    \myuline{niks-skersts}} $|$
-\BlueHref{https://github.com/NiksSkersts}{
-    \faGithub
-    \thinspace \thinspace
-    \myuline{NiksSkersts}} $|$
-\BlueHref{mailto:cv@nikssk.id.lv}{
-    \faEnvelope
-    \thinspace \thinspace
-    \myuline{cv@nikssk.id.lv}} $|$
+\BlueHref{mailto:cv@nikssk.id.lv}{\myuline{cv@nikssk.id.lv}} $|$
+\BlueHref{https://www.linkedin.com/in/niks-skersts/}{\myuline{LinkedIn}} $|$
+\BlueHref{https://github.com/NiksSkersts}{\myuline{GitHub}}
 
 %-----------SUMMARY-----------
 \section{Summary}
-\large{All-round system administrator with 5 years of Linux and Windows experience. IT Manager at a ship management company: I look after about 14 of our 50+ vessels and manage the servers across the whole fleet. Before that, service engineer at a university.
+\large{IT generalist with five years of experience in Linux and Windows administration, networking, and user support.
+I handle day-to-day IT for about 14 vessels and manage Proxmox hosts and Linux VMs across a fleet of more than 50.
+I automate server configuration with Ansible, maintain disaster recovery systems, and support staff ashore and crews at sea.
 % Point 5: name the role you are applying for, tailored per application, e.g.:
 % Looking for a Systems Administrator / Infrastructure Engineer role.
 }
@@ -169,12 +157,13 @@ Riga, Latvia $|$
       {IT Manager}{June 2024 -- Present }
       {SIA TBMarine Shipmanagement (Riga)}{Riga, Latvia}
       \resumeItemListStart
-        \resumeItem{About 14 vessels of my own, in a team of five covering 50+.}
-        \resumeItem{Servers across the whole fleet: Proxmox hosts and Debian/Ubuntu VMs, deployment and updates.}
-        \resumeItem{Configuration management with Ansible, monitoring with Zabbix.}
-        \resumeItem{Backups and disaster recovery.}
-        \resumeItem{Intune and Microsoft 365 for the shore office.}
-        \resumeItem{User support on shore and at sea.}
+        \resumeItem{Handle day-to-day IT for about 14 vessels as part of a five-person team covering more than 50.}
+        \resumeItem{Troubleshoot account access, software sync, and server issues for crews and shore staff.}
+        \resumeItem{Respond to after-hours outages and work with crews and providers to restore services and satellite links.}
+        \resumeItem{Deploy and update Proxmox hosts and Linux VMs across the fleet.}
+        \resumeItem{Use Ansible for configuration management and Zabbix to monitor servers and backups.}
+        \resumeItem{Maintain backup and recovery systems, including Bash scripts for Firebird databases.}
+        \resumeItem{Manage Intune and Microsoft 365 for the shore office.}
         % Point 5 (2026/27): maritime cyber resilience is in high demand. Uncomment ONLY if true and edit to match what you did:
         % \resumeItem{Contributed to vessel cyber resilience (IACS UR E26/E27, IMO cyber risk management): network segmentation, onboard backups, and audit preparation.}
         % \resumeItem{Supported NIS2 / Latvian National Cybersecurity Law compliance: asset inventory, incident response procedures, and backup policies.}
@@ -184,12 +173,35 @@ Riga, Latvia $|$
       {Service Engineer}{October 2021 -- June 2024  }
       {Latvia University of Life Sciences and Technologies}{Jelgava, Latvia}
       \resumeItemListStart
-        \resumeItem{Several hundred Windows workstations across 2 faculties.}
-        \resumeItem{GNU/Linux servers, software licensing, printers, and copiers.}
-        \resumeItem{Network cabling, switch configuration, and VLANs.}
-        \resumeItem{User support for faculty staff.}
+        \resumeItem{Helped staff across two faculties troubleshoot Windows workstation issues.}
+        \resumeItem{Maintained Linux servers, printers, and copiers and managed software licenses.}
+        \resumeItem{Configured switches and VLANs and worked on network cabling.}
       \resumeItemListEnd
     \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \large{\item{
+     \textbf{Operating systems}{: Linux, Windows Server, Windows workstations}\\
+     \textbf{Virtualization \& containers}{: Proxmox VE, Docker, LXC}\\
+     \textbf{Automation \& scripting}{: Ansible, Bash, PowerShell, Python}\\
+     \textbf{Monitoring}{: Zabbix}\\
+     \textbf{Storage \& disk imaging}{: ZFS, Clonezilla}\\
+     \textbf{Networking}{: IPv4/IPv6, VLANs, switching, cabling, VPNs, MikroTik}\\
+     \textbf{Network tools}{: Wireshark, Nmap, iPerf, NetBox}\\
+     \textbf{Web services}{: Caddy reverse proxy, TLS}\\
+     \textbf{Microsoft administration}{: Intune device and app management, Microsoft 365 user administration}\\
+     % Point 5 (2026/27 keywords): uncomment a row once you have hands-on use, even in a homelab.
+     % \textbf{Infrastructure as Code}{: Terraform / OpenTofu, Git-based workflows}\\
+     % \textbf{Observability}{: Prometheus, Grafana}\\
+     % \textbf{Orchestration}{: Kubernetes (k3s)}\\
+     % \textbf{Identity}{: Microsoft Entra ID, Microsoft 365}\\
+     % \textbf{Security \& compliance}{: IACS UR E26/E27, NIS2, network segmentation}\\
+     % \textbf{AI-assisted ops}{: LLM tools for scripting and documentation}\\
+     \textbf{Languages}{: Latvian -- native, English -- C1 Advanced (\BlueHref{https://cert.efset.org/49xJq9}{\myuline{EF SET}} 70/100, 2026)}
+     }}
+ \end{itemize}
 
 %-----------EDUCATION-----------
 % Samainīt vietām vietu un datumu, lai būtu vienots formāts visā CV
@@ -205,28 +217,6 @@ Riga, Latvia $|$
      }    \resumeItemListEnd
   \resumeSubHeadingListEnd
 
-%-----------SKILLS-----------
-\section{Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \large{\item{
-     \textbf{Operating systems}{: Debian, Ubuntu, Proxmox VE, Windows}\\
-     \textbf{Automation}{: Ansible, Bash, PowerShell, Python}\\
-     \textbf{Containers \& monitoring}{: Docker, LXC, Zabbix}\\
-     \textbf{Backup \& DR}{: disaster recovery setup and monitoring, ZFS, Clonezilla}\\
-     \textbf{Networking}{: IPv4/IPv6, VLANs, switching, cabling, MikroTik, Wireshark, Nmap, iPerf}\\
-     \textbf{Endpoint management}{: Microsoft Intune and Microsoft 365 (device, user, and app management)}\\
-     \textbf{Other}{: working knowledge of C\#, PL/SQL, HTML/CSS; PuTTY, Tabby}\\
-     % Point 5 (2026/27 keywords): uncomment a row once you have hands-on use, even in a homelab.
-     % \textbf{Infrastructure as Code}{: Terraform / OpenTofu, Git-based workflows}\\
-     % \textbf{Observability}{: Prometheus, Grafana}\\
-     % \textbf{Orchestration}{: Kubernetes (k3s)}\\
-     % \textbf{Identity}{: Microsoft Entra ID, Microsoft 365}\\
-     % \textbf{Security \& compliance}{: IACS UR E26/E27, NIS2, network segmentation}\\
-     % \textbf{AI-assisted ops}{: LLM tools for scripting and documentation}\\
-     \textbf{Languages}{: Latvian -- native, English -- C1 Advanced (\BlueHref{https://cert.efset.org/49xJq9}{\myuline{EF SET}} 70/100, 2026)}
-     }}
- \end{itemize}
-
 %-----------CERTIFICATIONS (point 5, fill in)-----------
 % Even one "in progress" helps with ATS filters. Good fits: RHCSA or LFCS (Linux),
 % CCNA (networking), MD-102 (Intune/endpoint), SC-300 (Entra ID identity).
@@ -235,20 +225,13 @@ Riga, Latvia $|$
 %   \resumeProjectHeading{\textbf{RHCSA -- Red Hat Certified System Administrator}}{in progress, 2027}
 % \resumeSubHeadingListEnd
 
-%-----------HOMELAB-----------
-\section{Homelab}
-\resumeItemListStart
-  \resumeItem{Self-hosted Proxmox environment for experimenting with infrastructure, services and automation.}
-  \resumeItem{MikroTik CCR router and switch, with all internal services accessible exclusively through VPN.}
-\resumeItemListEnd
-
 %-----------KEEPING CURRENT-----------
 \section{Keeping Current}
-\normalsize{
-\textbf{Linux}: \BlueHref{https://lwn.net}{LWN.net}, \BlueHref{https://latenightlinux.com/}{Late Night Linux}, \BlueHref{https://enterpriselinuxsecurity.show/}{Enterprise Linux Security}, \BlueHref{https://www.jeffgeerling.com/}{Jeff Geerling}, \BlueHref{https://klarasystems.com/}{Klara Systems}\\
-\textbf{Networking}: \BlueHref{https://packetpushers.net/}{Packet Pushers}, \BlueHref{https://blog.apnic.net}{APNIC Blog and PING}, \BlueHref{https://labs.ripe.net}{RIPE Labs}, \BlueHref{https://blog.ipspace.net}{ipSpace.net}, \BlueHref{https://blog.cloudflare.com/}{Cloudflare Blog}\\
-\textbf{Security}: \BlueHref{https://isc.sans.edu}{SANS Internet Storm Center}, \BlueHref{https://www.schneier.com/}{Schneier on Security}
-}
+\resumeItemListStart
+  \resumeItem{Run a Proxmox homelab to try out self-hosted services and automation.}
+  \resumeItem{Use a MikroTik CCR router and switch, with VPN-only access to internal services.}
+  \resumeItem{Follow Linux, networking, and security blogs and podcasts (\BlueHref{https://github.com/NiksSkersts/CV/blob/main/subscriptions-latest.opml}{RSS subscriptions}).}
+\resumeItemListEnd
 
 \begin{flushright}
     \small{(This CV is open source at \BlueHref{https://github.com/NiksSkersts/CV}{Github}).}
