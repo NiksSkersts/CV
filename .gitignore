@@ -1,0 +1,9 @@
+# LaTeX build output
+/eng.aux
+/eng.fdb_latexmk
+/eng.fls
+/eng.log
+/eng.out
+/eng.pdf
+/eng.synctex.gz
+/eng.xdv
